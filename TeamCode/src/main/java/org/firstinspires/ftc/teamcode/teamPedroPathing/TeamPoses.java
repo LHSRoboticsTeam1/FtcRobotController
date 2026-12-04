@@ -13,7 +13,8 @@ import org.lhssa.ftc.teamcode.pedroPathing.AllianceColor;
 
 public class TeamPoses {
     public static AllianceColor canonicalColor = AllianceColor.RED;
-    public static Pose startShootPose = new Pose(55.0, 9.0,Math.toRadians(90));
+    public static Pose startHiveUpPose = new Pose(55.0, 9.0,Math.toRadians(90));
+    public static Pose startHiveDownPose = new Pose(59, 133.2, Math.toRadians(-90));
     public static Pose midGardenPose = new Pose(30.85, 46.7);
     //public static  Pose startGardenPose = new Pose (17.0, 10.0, Math.toRadians(180));
     public static Pose endGardenPose = new Pose (11.0, 10.0, Math.toRadians(-90));

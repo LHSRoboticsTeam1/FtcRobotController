@@ -16,7 +16,7 @@ import java.util.List;
 
 //why is this here I deleted it
 @Disabled
-@TeleOp
+@TeleOp(name = "intake and transfer test")
 public class StarterOpMode extends OpMode{
     private RobotHardware robotHardware;
 
@@ -29,13 +29,7 @@ public class StarterOpMode extends OpMode{
     @Override
     public void init() {
 
-        PedroPathConfiguration pedroPathConfiguration = new PedroPathConfiguration( this );
-      follower = pedroPathConfiguration.getFollower();
-        robotHardware = new RobotHardware(this);
-        limelight = hardwareMap.get(Limelight3A.class, "limelight");
-        limelight.pipelineSwitch(8);
-        limelight.start();
-        bWasPressed = false;
+
     }
      public void init_loop() {
         LLResult llResult = limelight.getLatestResult();
